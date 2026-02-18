@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ce layout affiche un récapitulatif des données saisies
+  et permet à l'utilisateur de retourner à l'écran principal.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <!-- Titre de l'écran -->
+    <TextView
+        android:id="@+id/tv_titre_recap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Récapitulatif des Données"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Zone de texte pour afficher le résumé des informations -->
+    <TextView
+        android:id="@+id/tv_recap_contenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#34495E"
+        android:lineSpacingExtra="6dp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Bouton pour revenir à l'écran précédent -->
+    <Button
+        android:id="@+id/btn_retour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Retour"
+        android:backgroundTint="#3498DB"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
